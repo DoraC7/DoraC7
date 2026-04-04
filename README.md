@@ -3,7 +3,7 @@
 - 🐍 **Current Learning:** Python.
 - 🚀 **Latest Method:** Exploring the potential of **Vibe Coding** (AI-assisted development).
 - 🎒 **Interests:** Travelholic, focused on deep travel.
-- ⭐ **Latest Achievement:** Just built my first web game ([https://github.com/DoraC7/chomp-snake]).
+- ⭐ **Latest Achievement:** Just built my first web game ([[(https://chomp-snake.netlify.app)]]).
   
 
 ---
