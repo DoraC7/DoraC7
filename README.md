@@ -1,4 +1,4 @@
-# Hi, I'm [Dora] 👋
+# Hi, I'm Dora! 👋
 
 - 🐍 **Current Learning:** Python.
 - 🚀 **Latest Method:** Exploring the potential of **Vibe Coding** (AI-assisted development).
